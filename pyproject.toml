@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grapheme-transducer-index"
+version = "0.1.0"
+description = "Persistent Unicode 17 grapheme indexing and exact suffix boundary invalidation"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+
+[project.scripts]
+grapheme-index = "grapheme_index.__main__:main"
+
+[tool.setuptools]
+packages = ["grapheme_index"]
+license-files = ["LICENSE", "data/LICENSE"]
+
+[tool.setuptools.package-data]
+grapheme_index = ["ucd.json"]

@@ -1,0 +1,12 @@
+{
+  "text": "\ud83c\udde6\ud83c\udde7\ud83c\udde8\ud83c\udde9\ud83c\uddea\ud83c\uddeb | e\u0301 | \u0915\u094d\u0915",
+  "edits": [
+    {"start": 0, "end": 0, "text": "\ud83c\uddec"},
+    {"start": 0, "end": 4, "unit": "utf8", "text": ""},
+    {"base": 0, "start": 10, "end": 10, "text": "\n"},
+    {"base": 0, "start": 12, "end": 12, "unit": "utf16", "text": "\u0301"},
+    {"base": 0, "start": 15, "end": 16, "text": ""},
+    {"base": 0, "start": 0, "end": 17, "text": "\ud83d\udc69\u200d\ud83d\udcbb"},
+    {"start": 1, "end": 2, "text": ""}
+  ]
+}
